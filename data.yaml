@@ -1,0 +1,9 @@
+# Dataset root is relative to this YAML file.
+path: dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names:
+  0: Sinter
